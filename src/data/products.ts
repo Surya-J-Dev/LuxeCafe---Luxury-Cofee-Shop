@@ -1,0 +1,280 @@
+import { Product } from '../types';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Ethiopian Single Origin',
+    price: 24.99,
+    image: 'https://images.pexels.com/photos/1238929/pexels-photo-1238929.jpeg',
+    category: 'coffee',
+    description: 'Premium single-origin coffee from the highlands of Ethiopia with floral notes and bright acidity.',
+    ingredients: ['100% Arabica Coffee Beans'],
+    nutrition: { calories: 5, caffeine: 95, sugar: 0 },
+    rating: 4.8,
+    reviews: [
+      {
+        id: '1',
+        author: 'Coffee Enthusiast',
+        rating: 5,
+        comment: 'Exceptional quality and flavor profile. Best coffee I\'ve had!',
+        date: '2024-01-15'
+      }
+    ],
+    inStock: true
+  },
+  {
+    id: '2',
+    name: 'House Blend Espresso',
+    price: 19.99,
+    image: 'https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg',
+    category: 'coffee',
+    description: 'Our signature espresso blend with rich, bold flavors and a smooth finish.',
+    ingredients: ['Arabica Coffee Beans', 'Robusta Coffee Beans'],
+    nutrition: { calories: 5, caffeine: 120, sugar: 0 },
+    rating: 4.6,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '3',
+    name: 'Chocolate Croissant',
+    price: 4.99,
+    image: 'https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg',
+    category: 'pastries',
+    description: 'Buttery, flaky croissant filled with rich Belgian chocolate.',
+    ingredients: ['Flour', 'Butter', 'Chocolate', 'Eggs', 'Sugar'],
+    nutrition: { calories: 280, sugar: 15 },
+    rating: 4.9,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '4',
+    name: 'Artisan Coffee Mug',
+    price: 15.99,
+    image: 'https://images.pexels.com/photos/1251175/pexels-photo-1251175.jpeg',
+    category: 'merchandise',
+    description: 'Handcrafted ceramic mug perfect for your morning coffee ritual.',
+    rating: 4.7,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '5',
+    name: 'Colombian Reserve',
+    price: 27.99,
+    image: 'https://images.pexels.com/photos/1695052/pexels-photo-1695052.jpeg',
+    category: 'coffee',
+    description: 'Premium Colombian coffee with notes of caramel and dark chocolate.',
+    ingredients: ['100% Colombian Arabica Coffee Beans'],
+    nutrition: { calories: 5, caffeine: 90, sugar: 0 },
+    rating: 4.7,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '6',
+    name: 'Almond Biscotti',
+    price: 3.99,
+    image: 'https://images.pexels.com/photos/1191639/pexels-photo-1191639.jpeg',
+    category: 'pastries',
+    description: 'Traditional Italian biscotti with roasted almonds, perfect with coffee.',
+    ingredients: ['Almonds', 'Flour', 'Sugar', 'Eggs', 'Vanilla'],
+    nutrition: { calories: 120, sugar: 8 },
+    rating: 4.5,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '7',
+    name: 'Jamaican Blue Mountain',
+    price: 34.99,
+    image: 'https://images.pexels.com/photos/894695/pexels-photo-894695.jpeg',
+    category: 'coffee',
+    description: 'Rare and exquisite coffee from Jamaica with smooth, mild flavor and bright acidity.',
+    ingredients: ['100% Jamaican Blue Mountain Coffee Beans'],
+    nutrition: { calories: 5, caffeine: 85, sugar: 0 },
+    rating: 4.9,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '8',
+    name: 'Earl Grey Supreme',
+    price: 12.99,
+    image: 'https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg',
+    category: 'tea',
+    description: 'Classic Earl Grey with bergamot oil and premium black tea leaves.',
+    ingredients: ['Black Tea', 'Bergamot Oil', 'Natural Flavors'],
+    nutrition: { calories: 0, caffeine: 40, sugar: 0 },
+    rating: 4.6,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '9',
+    name: 'Chai Masala Blend',
+    price: 14.99,
+    image: 'https://images.pexels.com/photos/1458671/pexels-photo-1458671.jpeg',
+    category: 'tea',
+    description: 'Spiced Indian chai with cardamom, cinnamon, and warming spices.',
+    ingredients: ['Black Tea', 'Cardamom', 'Cinnamon', 'Ginger', 'Cloves'],
+    nutrition: { calories: 0, caffeine: 35, sugar: 0 },
+    rating: 4.8,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '10',
+    name: 'French Macaron Assortment',
+    price: 18.99,
+    image: 'https://images.pexels.com/photos/1458682/pexels-photo-1458682.jpeg',
+    category: 'pastries',
+    description: 'Delicate French macarons in six flavors: vanilla, chocolate, raspberry, pistachio, lavender, and salted caramel.',
+    ingredients: ['Almond Flour', 'Egg Whites', 'Sugar', 'Food Coloring', 'Natural Flavors'],
+    nutrition: { calories: 90, sugar: 12 },
+    rating: 4.9,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '11',
+    name: 'Pour-Over Coffee Maker',
+    price: 45.99,
+    image: 'https://images.pexels.com/photos/1458673/pexels-photo-1458673.jpeg',
+    category: 'accessories',
+    description: 'Professional-grade ceramic pour-over coffee maker for the perfect cup every time.',
+    rating: 4.7,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '12',
+    name: 'Coffee Grinder Pro',
+    price: 89.99,
+    image: 'https://images.pexels.com/photos/1458683/pexels-photo-1458683.jpeg',
+    category: 'accessories',
+    description: 'Electric burr grinder with 40 grind settings for optimal coffee extraction.',
+    rating: 4.8,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '13',
+    name: 'LuxeCafé Gift Box',
+    price: 49.99,
+    image: 'https://images.pexels.com/photos/1458674/pexels-photo-1458674.jpeg',
+    category: 'gifts',
+    description: 'Curated gift box featuring our best-selling coffee, tea, and artisanal treats.',
+    rating: 4.9,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '14',
+    name: 'Monthly Coffee Subscription',
+    price: 39.99,
+    image: 'https://images.pexels.com/photos/1458684/pexels-photo-1458684.jpeg',
+    category: 'subscriptions',
+    description: 'Monthly delivery of freshly roasted coffee beans from around the world.',
+    rating: 4.8,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '15',
+    name: 'Guatemalan Antigua',
+    price: 22.99,
+    image: 'https://images.pexels.com/photos/1458675/pexels-photo-1458675.jpeg',
+    category: 'coffee',
+    description: 'Medium-bodied coffee with chocolate notes and a hint of spice from the Antigua region.',
+    ingredients: ['100% Guatemalan Arabica Coffee Beans'],
+    nutrition: { calories: 5, caffeine: 95, sugar: 0 },
+    rating: 4.6,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '16',
+    name: 'Green Tea Jasmine',
+    price: 11.99,
+    image: 'https://images.pexels.com/photos/1458685/pexels-photo-1458685.jpeg',
+    category: 'tea',
+    description: 'Delicate green tea scented with jasmine flowers for a floral, refreshing taste.',
+    ingredients: ['Green Tea', 'Jasmine Flowers'],
+    nutrition: { calories: 0, caffeine: 25, sugar: 0 },
+    rating: 4.5,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '17',
+    name: 'Pain au Chocolat',
+    price: 5.99,
+    image: 'https://images.pexels.com/photos/1458676/pexels-photo-1458676.jpeg',
+    category: 'pastries',
+    description: 'Classic French pastry with layers of buttery dough and dark chocolate.',
+    ingredients: ['Flour', 'Butter', 'Dark Chocolate', 'Eggs', 'Sugar'],
+    nutrition: { calories: 320, sugar: 18 },
+    rating: 4.8,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '18',
+    name: 'Coffee Scale & Timer',
+    price: 29.99,
+    image: 'https://images.pexels.com/photos/1458686/pexels-photo-1458686.jpeg',
+    category: 'accessories',
+    description: 'Precision coffee scale with built-in timer for perfect brewing ratios.',
+    rating: 4.6,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '19',
+    name: 'Barista Starter Kit',
+    price: 79.99,
+    image: 'https://images.pexels.com/photos/1458677/pexels-photo-1458677.jpeg',
+    category: 'gifts',
+    description: 'Complete kit for aspiring baristas including grinder, scale, and brewing guide.',
+    rating: 4.7,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '20',
+    name: 'Tea Lover\'s Collection',
+    price: 34.99,
+    image: 'https://images.pexels.com/photos/1458687/pexels-photo-1458687.jpeg',
+    category: 'gifts',
+    description: 'Assorted premium teas including Earl Grey, Chai, Jasmine, and English Breakfast.',
+    rating: 4.8,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '21',
+    name: 'Quarterly Coffee Club',
+    price: 99.99,
+    image: 'https://images.pexels.com/photos/1458678/pexels-photo-1458678.jpeg',
+    category: 'subscriptions',
+    description: 'Quarterly delivery of rare and limited-edition coffee beans with tasting notes.',
+    rating: 4.9,
+    reviews: [],
+    inStock: true
+  },
+  {
+    id: '22',
+    name: 'Coffee & Pastry Bundle',
+    price: 29.99,
+    image: 'https://images.pexels.com/photos/1458688/pexels-photo-1458688.jpeg',
+    category: 'gifts',
+    description: 'Perfect pairing of our House Blend coffee with assorted pastries.',
+    rating: 4.7,
+    reviews: [],
+    inStock: true
+  }
+];
+
+export const featuredProducts = products.slice(0, 3);
